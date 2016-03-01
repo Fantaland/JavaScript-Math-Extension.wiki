@@ -1,1 +1,8 @@
 Welcome to the JavaScript-Math-Extension wiki!  Feel free to look around!  The wiki should be mostly updated within a week of the most previous release.
+
+# NEWS
+## Bugs
+I am aware of a number of bugs in the program right now, but if you find any (such as incorrect calculations), post them under the issues section.  I and extension users appreciate your help!
+
+## Version 1.1
+Version 1.1 is under development right now.  You can grab a copy if you like, but not much will be different until sometime around March 1st, when it will actually come out.
