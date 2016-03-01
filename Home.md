@@ -1,6 +1,7 @@
+# Welcome!
 Welcome to the JavaScript-Math-Extension wiki!  Feel free to look around!  The wiki should be mostly updated within a week of the most previous release.
 
-# NEWS
+# News
 ## Bugs
 I am aware of a number of bugs in the program right now, but if you find any (such as incorrect calculations), post them under the issues section.  I and extension users appreciate your help!
 
