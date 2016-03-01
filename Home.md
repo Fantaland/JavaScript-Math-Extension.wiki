@@ -1,1 +1,1 @@
-Welcome to the JavaScript-Math-Extension wiki!
+Welcome to the JavaScript-Math-Extension wiki!  Feel free to look around!  The wiki should be mostly updated within a week of the most previous release.
