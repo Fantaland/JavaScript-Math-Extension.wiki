@@ -10,3 +10,6 @@ Version 1.1 is under development right now.  You can grab a copy if you like, bu
 
 ## Documentation
 Documentation is still getting updated, but you should be able to guess your way through most of the undocumented stuff right now if you really want to... or you can wait for it to get updated (which should be somewhat soon).
+
+##Old Versions
+Old versions of the script are available as separate branches, if you need them for any reason.  However so far, nothing has been overwritten and no major changes that would make you want to use an old version exist yet.
