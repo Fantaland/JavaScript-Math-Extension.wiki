@@ -1,10 +1,12 @@
 ## Description
-The DegToRad() function converts degrees to radians, and returns the answer.
+The degToRad() function converts degrees to radians, and returns the answer.
 
 ## Parameters
 The function takes one parameter, which is degrees.
 
-Example:
+    degToRad(degrees);
+
+##Example:
 
     var answer = degToRad(57.3);
 
