@@ -11,3 +11,6 @@ The function takes one parameter, which is the number (in degrees) you want to a
     var answer = Math.cosDegrees(15);
 
 The variable answer should equal something near 0.96.
+
+##History of Function
+Added in Version 1.0
