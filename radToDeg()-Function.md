@@ -11,3 +11,6 @@ The function takes one parameter, which is radians.
     var answer = Math.radToDeg(1);
 
 This would mean the variable answer would equal just under 57.3.
+
+##History
+Added in Version 1.0
