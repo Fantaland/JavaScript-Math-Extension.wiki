@@ -7,3 +7,6 @@ I am aware of a number of bugs in the program right now, but if you find any (su
 
 ## Version 1.1
 Version 1.1 is under development right now.  You can grab a copy if you like, but not much will be different until sometime around March 1st, when the script will actually be updated.  However, you can **checkout the changelog under the Version 1.1 branch to see some of the upcoming features.**
+
+## Documentation
+Documentation is still getting updated, but you should be able to guess your way through most of the undocumented stuff right now if you really want to... or you can wait for it to get updated (which should be somewhat soon).
