@@ -18,6 +18,7 @@ In similar suit, if you have embedded JavaScript in your HTML, here is how it sh
 
     <body>
         <button onmouseup='Math.findAreaCircle(5)'></button>
+
         <script>
             var ans = Math.distTwoDimension(5, 7, 6, 10);
         </script>
