@@ -5,6 +5,9 @@ Welcome to the JavaScript-Math-Extension wiki!  Feel free to look around!  The w
 The extension is open to use for anything.  The purpose is simply to help out anyone, no matter what it be.
 
 # News
+##Version 1.1.1 Released!
+Just a few hours after 1.1 was released, some bugs were found with some of the new functions.  Certainly get this fix.  No new functions, just improvements to the 1.1 additions.
+
 ## Version 1.1 Released!
 Version 1.1 is live!  It brings awesome new functions, bug fixes, and more!  Documentation should be updated within the week.  Feel free to head on over and grab a copy!
 
