@@ -5,6 +5,9 @@ Welcome to the JavaScript-Math-Extension wiki!  Feel free to look around!  The w
 The extension is open to use for anything.  The purpose is simply to help out anyone, no matter what it be.
 
 # News
+##Version 1.1.4 Released
+A few days ago 1.1.4 was released.  It added some more functions and a couple bug fixes.  I am working on updating the documentation to it as well.  The only other change is with circle functions, syntax was changed from Math.functionCircleName() to Math.circle.functionName().
+
 ##Version 1.2 Focus
 Hi everyone, here is the latest on the extension and changes to be made in 1.2.  Besides more functions, work has already began on reformatting all of the functions and adding new objects.  Instead of having to write long function names, objects are being created such as circle, so functions would be called as Math.circle.findArc(5, 3).  This shortens the function names and opens up a variety of other possibilities.  When this gets released soon, the documentation will be quickly updated.
 
