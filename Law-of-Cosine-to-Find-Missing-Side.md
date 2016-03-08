@@ -1,5 +1,5 @@
 ##Description
-This function used the law of cosine to solve for a missing side, and returns the answer.
+This function uses the law of cosine to solve for a missing side, and returns the answer.
 
 ##Parameters
 
